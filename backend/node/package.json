@@ -1,0 +1,1 @@
+{"dependencies":{"express":"^4.19.2"},"description":"Site e API de orçamentos da Arkham Systems (Node.js + Express)","main":"server.js","name":"arkham-systems-site","private":true,"scripts":{"start":"node server.js"},"version":"1.0.0"}
